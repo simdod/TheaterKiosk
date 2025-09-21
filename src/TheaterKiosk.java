@@ -16,6 +16,8 @@ public class TheaterKiosk
     {
         Scanner in = new Scanner(System.in);
 
+        System.out.print("Enter your age: ");
+
         if(in.hasNextInt())
         {
             int age = in.nextInt();
@@ -29,7 +31,7 @@ public class TheaterKiosk
         else
         {
             String trash = in.nextLine();
-            System.out.println("Invalid input: " + trash); 
+            System.out.println("Invalid input: " + trash);
         }
     }
 }
