@@ -1,0 +1,35 @@
+import java.util.Scanner;
+public class TheaterKiosk
+{
+    // Declare variables
+    // num age
+
+    // User prompt
+    // OUTPUT "Please enter your age: "
+    // INPUT age
+
+    // Conditionals
+    // IF age >= 21 THEN
+    // OUTPUT "You get a wrist band."
+    // END IF
+    public static void main(String[] args)
+    {
+        Scanner in = new Scanner(System.in);
+
+        if(in.hasNextInt())
+        {
+            int age = in.nextInt();
+            in.nextLine();
+
+            if(age >= 21 )
+            {
+                System.out.println("You get a wrist band!");
+            }
+        }
+        else
+        {
+            String trash = in.nextLine();
+            System.out.println("Invalid input: " + trash); 
+        }
+    }
+}
